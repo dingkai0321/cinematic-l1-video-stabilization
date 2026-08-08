@@ -51,7 +51,7 @@ The implementation supports both global optimization and overlapping-window opti
 Python 3.9 or newer is recommended.
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/dingkai0321/cinematic-l1-video-stabilization.git
 cd cinematic-l1-video-stabilization/cinematic_l1_stabilizer
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate
