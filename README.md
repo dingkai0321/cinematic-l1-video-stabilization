@@ -14,6 +14,27 @@ Each preview compares the original footage with the proposed Cinematic-L1 result
 
 The Running_2 example shows smoother virtual-camera motion while retaining a natural forward movement. In the more difficult Climbing_4 sequence, Cinematic-L1 reduces jitter while preserving more of the visible frame than the two smoothing baselines.
 
+### Additional qualitative results
+
+The still frames below provide a closer view of crop retention and geometric distortion across four test scenes. Each image uses the same layout: original (top left), Cinematic-L1 (top right), moving-average baseline (bottom left), and Gaussian baseline (bottom right).
+
+| Night sequence | Climbing_4 |
+| --- | --- |
+| ![Four-way stabilization comparison on a night sequence](assets/night-comparison.jpg) | ![Four-way stabilization comparison on Climbing_4](assets/climbing-still-comparison.jpg) |
+
+| Running_2 | Outdoor sequence |
+| --- | --- |
+| ![Four-way stabilization comparison on Running_2](assets/running-still-comparison.jpg) | ![Four-way stabilization comparison on an outdoor sequence](assets/outdoor-comparison.jpg) |
+
+### Trajectory analysis
+
+The blue curves show the estimated adjacent log-homography translation, while the orange curves show the optimized Cinematic-L1 derivative. The optimized paths suppress high-frequency jitter while retaining intentional low-frequency camera motion.
+
+| Sequence 1 | Sequence 2 |
+| --- | --- |
+| ![Sequence 1 horizontal translation trajectory](assets/transX1.png) | ![Sequence 2 horizontal translation trajectory](assets/transX2.png) |
+| ![Sequence 1 vertical translation trajectory](assets/transY1.png) | ![Sequence 2 vertical translation trajectory](assets/transY2.png) |
+
 ## How it works
 
 1. Detect SIFT or ORB features and match consecutive frames.
@@ -100,7 +121,7 @@ For an input named `input.mp4`, the selected output directory contains:
 
 ```text
 .
-├── assets/                         # README comparison previews
+├── assets/                         # Animated comparisons, still results, and plots
 ├── cinematic_l1_stabilizer/
 │   ├── cinematic_l1.py             # Complete stabilization pipeline
 │   ├── requirements.txt

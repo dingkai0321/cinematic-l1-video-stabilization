@@ -30,3 +30,6 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# Local full-resolution sources for the optimized README stills
+assets/[1-4].PNG
