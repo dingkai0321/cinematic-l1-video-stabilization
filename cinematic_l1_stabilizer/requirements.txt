@@ -1,0 +1,8 @@
+numpy
+opencv-python
+scipy
+matplotlib
+tqdm
+cvxpy
+osqp
+clarabel

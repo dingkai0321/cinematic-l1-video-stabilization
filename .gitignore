@@ -1,0 +1,32 @@
+# Reports, presentations, and recorded presentation
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+Introduction video.mp4
+
+# Input and generated videos
+cinematic_l1_stabilizer/data/*
+!cinematic_l1_stabilizer/data/README.md
+cinematic_l1_stabilizer/outputs/
+outputs/
+*.avi
+*.mkv
+*.mov
+*.mp4
+*.webm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
